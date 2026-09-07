@@ -28,9 +28,9 @@ func main() {
 	flag.IntVar(&timeout, "timeout", 10,
 		"timeout in seconds for initial conn, default - 10s")
 	flag.StringVar(&file, "f", "",
-		"file to read hostnames from default - stdin")
+		"file to read hostnames from, default - stdin")
 	flag.StringVar(&file, "file", "",
-		"file to read hostnames from default - stdin")
+		"file to read hostnames from, default - stdin")
 	// TODO: should be able to use any grouping system
 	// TODO: perhaps use a cfg file to determine grouping system
 	flag.StringVar(&rangeexp, "r", "",

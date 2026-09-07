@@ -2,12 +2,12 @@ Usage
 ======
 
 ```go
-import "github.com/square/gcmd"
+import "github.com/square/gssh/gcmd"
 
 nodes = []string{"host1", "host2"}
 
 // __NODE__ is replaced by each node
-g := gcmd.New(nodes, "ssh", ,"__NODE__", "uname")
+g := gcmd.New(nodes, "ssh", "__NODE__", "uname")
 
 // maximum number of commands to run in parallel
 g.Maxflight = 10
